@@ -10,7 +10,7 @@ class LoginPage extends StatefulWidget {
 }
 
 class _LoginPageState extends State<LoginPage> {
-  //const LoginPage({ Key? key }) : super(key: key);
+  const LoginPage({ Key? key }) : super(key: key);
   String name = "";
   bool changeButton = false;
   @override
@@ -112,3 +112,5 @@ class _LoginPageState extends State<LoginPage> {
         ));
   }
 }
+
+//Hell
